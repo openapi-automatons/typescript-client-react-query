@@ -45,10 +45,10 @@
   dependencies:
     js-yaml "^5.5.0"
 
-"@automatons/typescript-client-fetch@^1.2.40":
-  version "1.2.40"
-  resolved "https://registry.yarnpkg.com/@automatons/typescript-client-fetch/-/typescript-client-fetch-1.2.40.tgz#e46e58f640049de886ed9b376ddbada124540473"
-  integrity sha512-jU9vUwQ+ds0XSTRu2X5dYrQQ/bwYzyDmHQy1OIgW8O51jJ78S5rwMt7mWew6qPk8rmf9dL1p0EhCcnBUGvsD+g==
+"@automatons/typescript-client-fetch@^1.2.43":
+  version "1.2.43"
+  resolved "https://registry.yarnpkg.com/@automatons/typescript-client-fetch/-/typescript-client-fetch-1.2.43.tgz#c2e673821b89233beabba3c8393739240238f6a8"
+  integrity sha512-SiVwWOfDUjelCr1OTCFyp9U+8DuuxEDKDAZaG2nZiLUdwd0qmLTqLP2QMYyD2KhlgLvsvmeQRm3Oys5LSj/Udw==
   dependencies:
     "@automatons/parser" "^1.2.86"
     "@automatons/tools" "^2.2.59"
