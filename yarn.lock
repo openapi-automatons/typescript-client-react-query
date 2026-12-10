@@ -30,7 +30,7 @@
   resolved "https://registry.yarnpkg.com/@actions/io/-/io-3.0.2.tgz#6f89b27a159d109836d983efa283997c23b92284"
   integrity sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==
 
-"@automatons/parser@^1.2.86", "@automatons/parser@^1.2.89":
+"@automatons/parser@^1.2.89":
   version "1.2.90"
   resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.90.tgz#a2b4c5f95df83b6dc9416aeb1077d8bd8bb2097c"
   integrity sha512-0BeEa2d9H61vkanxY8KCmrxnmW+WIt3ghaLhTN1tg8KpI2QlmorRDvjrRb93xG553HzugSfUtiYTT0dMrx5PCA==
@@ -38,21 +38,21 @@
     "@automatons/tools" "^2.2.60"
     change-case "^5.4.4"
 
-"@automatons/tools@^2.2.59", "@automatons/tools@^2.2.60", "@automatons/tools@^2.2.62":
+"@automatons/tools@^2.2.60", "@automatons/tools@^2.2.62":
   version "2.2.62"
   resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.62.tgz#8fa1cf717822a841fdaf689472c66ca2d95e9ab1"
   integrity sha512-3erQ9/adc48h3bWmqATT0+HfIx+dZxMCmMliFLMcPuwto6nRof8xAjFlx6SBZQFasRZCa/JYi5Eqo0vuFH52NQ==
   dependencies:
     js-yaml "^5.5.0"
 
-"@automatons/typescript-client-fetch@^1.2.43":
-  version "1.2.43"
-  resolved "https://registry.yarnpkg.com/@automatons/typescript-client-fetch/-/typescript-client-fetch-1.2.43.tgz#c2e673821b89233beabba3c8393739240238f6a8"
-  integrity sha512-SiVwWOfDUjelCr1OTCFyp9U+8DuuxEDKDAZaG2nZiLUdwd0qmLTqLP2QMYyD2KhlgLvsvmeQRm3Oys5LSj/Udw==
+"@automatons/typescript-client-fetch@^1.2.47":
+  version "1.2.47"
+  resolved "https://registry.yarnpkg.com/@automatons/typescript-client-fetch/-/typescript-client-fetch-1.2.47.tgz#2f84ca04c01447bdeea77fd38588e0ae74b6170f"
+  integrity sha512-4rmxWKgWMEqzfUxdyeWVF0iLwzUUOaF+eKYo08fx5jW45gG5c8qNyonP1nl7O6/myiB28ZyBDlXIpxCsmdyfzQ==
   dependencies:
-    "@automatons/parser" "^1.2.86"
-    "@automatons/tools" "^2.2.59"
-    prettier "^3.10.1"
+    "@automatons/parser" "^1.2.89"
+    "@automatons/tools" "^2.2.62"
+    prettier "^3.10.2"
     ts-morph "^28.0.0"
 
 "@babel/code-frame@^7.0.0", "@babel/code-frame@^7.26.2", "@babel/code-frame@^7.29.7":
@@ -4246,7 +4246,7 @@ prelude-ls@^1.2.1:
   resolved "https://registry.yarnpkg.com/prelude-ls/-/prelude-ls-1.2.1.tgz#debc6489d7a6e6b0e7611888cec880337d316396"
   integrity sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==
 
-prettier@^3.10.1, prettier@^3.10.2:
+prettier@^3.10.2:
   version "3.10.2"
   resolved "https://registry.yarnpkg.com/prettier/-/prettier-3.10.2.tgz#b5cecbafb490b54f749723ca735ee3407a5834c9"
   integrity sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==
