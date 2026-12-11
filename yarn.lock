@@ -30,12 +30,12 @@
   resolved "https://registry.yarnpkg.com/@actions/io/-/io-3.0.2.tgz#6f89b27a159d109836d983efa283997c23b92284"
   integrity sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==
 
-"@automatons/parser@^1.2.89", "@automatons/parser@^1.2.92":
-  version "1.2.92"
-  resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.92.tgz#d785a9f505048ef49310f3c3ee728d0f309dd3e8"
-  integrity sha512-i5R2Gk1ja9xNxrxuHJs1DEvQTCW0ubiPLLAN4GoeJnBQWU9hCxUIheKFPy0PCnco4t3x6f3sBuE1GCyOS9TzHg==
+"@automatons/parser@^1.2.90", "@automatons/parser@^1.2.92":
+  version "1.2.96"
+  resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.96.tgz#e496c00b24c526eba64905449565172565ad4a8e"
+  integrity sha512-q1qTLyZtpCfqmWbItbkom77qpL+3aN9lHfkr+WEh3n/Sf659bxuJTrjIrUIGXpkQlC6CIFApzktpGobCnatuYA==
   dependencies:
-    "@automatons/tools" "^2.2.62"
+    "@automatons/tools" "^2.2.63"
     change-case "^5.4.4"
 
 "@automatons/tools@^2.2.62", "@automatons/tools@^2.2.63":
@@ -45,12 +45,12 @@
   dependencies:
     js-yaml "^5.5.0"
 
-"@automatons/typescript-client-fetch@^1.2.47":
-  version "1.2.47"
-  resolved "https://registry.yarnpkg.com/@automatons/typescript-client-fetch/-/typescript-client-fetch-1.2.47.tgz#2f84ca04c01447bdeea77fd38588e0ae74b6170f"
-  integrity sha512-4rmxWKgWMEqzfUxdyeWVF0iLwzUUOaF+eKYo08fx5jW45gG5c8qNyonP1nl7O6/myiB28ZyBDlXIpxCsmdyfzQ==
+"@automatons/typescript-client-fetch@^1.2.48":
+  version "1.2.48"
+  resolved "https://registry.yarnpkg.com/@automatons/typescript-client-fetch/-/typescript-client-fetch-1.2.48.tgz#1faf9c89231147fd1ffed9c17be688d0a6639dbd"
+  integrity sha512-/JF/gwiVkNRoM5I9LiO8dJMB1atLgZgU1UPXGmBq6a3lvGa6tYQNxcCdfJvWCnMv3pUznMKiiCdao5vaB+hkyw==
   dependencies:
-    "@automatons/parser" "^1.2.89"
+    "@automatons/parser" "^1.2.90"
     "@automatons/tools" "^2.2.62"
     prettier "^3.10.2"
     ts-morph "^28.0.0"
@@ -2309,10 +2309,10 @@ escape-string-regexp@^4.0.0:
   resolved "https://registry.yarnpkg.com/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz#14ba83a5d373e3d311e5afca29cf5bfad965bf34"
   integrity sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==
 
-eslint-config-prettier@^10.1.9:
-  version "10.1.9"
-  resolved "https://registry.yarnpkg.com/eslint-config-prettier/-/eslint-config-prettier-10.1.9.tgz#748a96b6537d6dae9580b29e26014c4fbe791faa"
-  integrity sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==
+eslint-config-prettier@^10.2.0:
+  version "10.2.0"
+  resolved "https://registry.yarnpkg.com/eslint-config-prettier/-/eslint-config-prettier-10.2.0.tgz#9046e797b6fdbc4e9baad94c5027b9d5bcdc1985"
+  integrity sha512-cHIX3FC55lfB6ZTW6Gim/z4/y5kXu+GMGvlU8TJ6QzZFMs3M4SPiUvTx1jp8F7lE/hPv0pXAB3J7AcBo/DINvA==
 
 eslint-scope@^9.1.2:
   version "9.1.2"
