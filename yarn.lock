@@ -30,27 +30,27 @@
   resolved "https://registry.yarnpkg.com/@actions/io/-/io-3.0.2.tgz#6f89b27a159d109836d983efa283997c23b92284"
   integrity sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==
 
-"@automatons/parser@^1.2.100", "@automatons/parser@^1.2.98":
-  version "1.2.104"
-  resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.104.tgz#b79d7b497bd19230150858b500ebc4628d6674e3"
-  integrity sha512-sc9EWb5rfwT+RY3MgoBb/dF+1WuQrV+36KavUegiNEjTij0is8GTtQ1ERIBiZblsAjBtNnyOWc36fmiKD2UF3g==
+"@automatons/parser@^1.2.100", "@automatons/parser@^1.2.101":
+  version "1.2.110"
+  resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.110.tgz#de196e408451c7043bae57a69432aee2944fdbc5"
+  integrity sha512-gAGxyAxx6Ijhepebt9zEwSlcfQc7VWfjmu3oG4M33YL844/PpPWCxT9RM2h19nP0dkV986fIqcqCmExWZdMPAg==
   dependencies:
-    "@automatons/tools" "^2.2.72"
+    "@automatons/tools" "^2.2.73"
     change-case "^5.4.4"
 
-"@automatons/tools@^2.2.67", "@automatons/tools@^2.2.69", "@automatons/tools@^2.2.72":
-  version "2.2.73"
-  resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.73.tgz#586f6a87bfbea6610bc8015222fb48262cf343a6"
-  integrity sha512-lRGHBQpbHHfb/aTktVG0Q0FdSm7ggtibx6ZE1Nn5sdeuJKnQR6AFUcPhtR9wt509R2cB81VV1+5DwDHWaokRCw==
+"@automatons/tools@^2.2.67", "@automatons/tools@^2.2.69", "@automatons/tools@^2.2.73":
+  version "2.2.80"
+  resolved "https://registry.yarnpkg.com/@automatons/tools/-/tools-2.2.80.tgz#0e1fca5ea0925bdcf9ebd96d6d95d05ddfca265c"
+  integrity sha512-Z/RsRgas+5fBJJL69xov6jgbSQi9Ic2qzfMbBdxtscRxY63O2yj5iCd6GnSjEpvClc+h5C36E2ILu0SDl7Tayw==
   dependencies:
-    js-yaml "^5.6.0"
+    js-yaml "^5.6.1"
 
-"@automatons/typescript-client-fetch@^1.2.58":
-  version "1.2.58"
-  resolved "https://registry.yarnpkg.com/@automatons/typescript-client-fetch/-/typescript-client-fetch-1.2.58.tgz#f9282a8655e44fee51b586dbf14707d1edfb4544"
-  integrity sha512-MORiYWgU8ZHAipwEpyraDBw1Ij9XK0cKud4KmRrk9xA/jqF5cCpx6guKsvPNGPJjKgtDcL3h0YTsNVz/XzyOZQ==
+"@automatons/typescript-client-fetch@^1.2.60":
+  version "1.2.60"
+  resolved "https://registry.yarnpkg.com/@automatons/typescript-client-fetch/-/typescript-client-fetch-1.2.60.tgz#8b13aca140317b00d477f1807be3aaacab2840aa"
+  integrity sha512-oEcSsVQjS33+akaJT7H/jtU1cddqlubB3kKaSpmC0SUTlEAtDPzG/d7IvFW1JIfB0YOSA9uigu5BKNsr34P0pw==
   dependencies:
-    "@automatons/parser" "^1.2.98"
+    "@automatons/parser" "^1.2.101"
     "@automatons/tools" "^2.2.67"
     prettier "^3.10.3"
     ts-morph "^28.0.0"
@@ -3057,10 +3057,10 @@ js-yaml@^4.1.0:
   dependencies:
     argparse "^2.0.1"
 
-js-yaml@^5.6.0:
-  version "5.6.0"
-  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.6.0.tgz#e17aa1605da9959a9e04b758a721eaeae2730c15"
-  integrity sha512-fF1WnlbTX3gxmLf3gjj8qXnXFVMA1E7UcYQeUhI+FwyvAVE5kxaGqJWBIqBVyyxItIGfo3wU3xRzBJxR6iSG1g==
+js-yaml@^5.6.1:
+  version "5.6.1"
+  resolved "https://registry.yarnpkg.com/js-yaml/-/js-yaml-5.6.1.tgz#9e6607e8d61fbcb0a4570a57972ec15cdf16d3ae"
+  integrity sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==
   dependencies:
     argparse "^3.0.3"
 
