@@ -4947,10 +4947,10 @@ ts-interface-checker@^0.1.9:
   resolved "https://registry.yarnpkg.com/ts-interface-checker/-/ts-interface-checker-0.1.13.tgz#784fd3d679722bc103b1b4b8030bcddb5db2a699"
   integrity sha512-Y/arvbn+rrz3JCKl9C4kVNfTfSm2/mEp5FSz5EsZSANGPSlQrpRI5M4PKF+mJnE52jOO90PnPSc3Ur3bTQw0gA==
 
-ts-morph@^29.0.1:
-  version "29.0.1"
-  resolved "https://registry.yarnpkg.com/ts-morph/-/ts-morph-29.0.1.tgz#ac4436b82ada9a1d60e01ffa3d56c596d8c27ff5"
-  integrity sha512-4ETdNsqIwDVdn9t28qxSLvn3hcvBU6TQ8pWq/vJ9J8ZWjORNyAd0nHAI7DYGQpza9BXpZRC0QH1cOLN/Ntrinw==
+ts-morph@^29.0.1, ts-morph@^29.1.1:
+  version "29.1.1"
+  resolved "https://registry.yarnpkg.com/ts-morph/-/ts-morph-29.1.1.tgz#379f560cd54bf5764aa72ecba558af36f4b60f5e"
+  integrity sha512-kMrxKeOU/Uo4lqv6nieSW62h3QjYGT712tt9s/9ipszFbQeG5MFceFi6W1zK8+f3z/mXPmvDZlO/JIgbEYMZfg==
   dependencies:
     "@ts-morph/common" "~0.30.0"
     code-block-writer "^13.0.3"
