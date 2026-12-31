@@ -38,7 +38,7 @@
   "dependencies": {
     "@automatons/parser": "^1.2.100",
     "@automatons/tools": "^2.2.69",
-    "@automatons/typescript-client-fetch": "^1.2.74",
+    "@automatons/typescript-client-fetch": "^1.2.75",
     "prettier": "^3.10.3",
     "ts-morph": "^29.1.1"
   },
@@ -66,7 +66,7 @@
     "semantic-release": "^25.0.9",
     "tsup": "^9.0.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.77.0",
+    "typescript-eslint": "^8.78.0",
     "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
