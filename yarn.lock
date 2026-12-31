@@ -30,7 +30,7 @@
   resolved "https://registry.yarnpkg.com/@actions/io/-/io-3.0.2.tgz#6f89b27a159d109836d983efa283997c23b92284"
   integrity sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==
 
-"@automatons/parser@^1.2.100", "@automatons/parser@^1.2.105":
+"@automatons/parser@^1.2.100", "@automatons/parser@^1.2.111":
   version "1.2.112"
   resolved "https://registry.yarnpkg.com/@automatons/parser/-/parser-1.2.112.tgz#b6bf7fd0eb5bdfdb18ebf6762294ce1eceb80a86"
   integrity sha512-RoMrq1WU6zYh31uMDtHurAKg171MvkPqym312pkx6TkqVPoj4WpJ1JuCQeCl0pFirbg8d+r09r14oirCJj6qNg==
@@ -45,15 +45,15 @@
   dependencies:
     js-yaml "^5.6.1"
 
-"@automatons/typescript-client-fetch@^1.2.74":
-  version "1.2.74"
-  resolved "https://registry.yarnpkg.com/@automatons/typescript-client-fetch/-/typescript-client-fetch-1.2.74.tgz#471bbde3aacea7c74238a2ee9293dd2b83ebb4a7"
-  integrity sha512-chCe64DRmamiivi9K2Zs9OicqweHyyPsaHg+FS4GrecsS8hEeW0HSQZmi64DN9tPAoSifscg8Eu98jxeQs+dqA==
+"@automatons/typescript-client-fetch@^1.2.75":
+  version "1.2.75"
+  resolved "https://registry.yarnpkg.com/@automatons/typescript-client-fetch/-/typescript-client-fetch-1.2.75.tgz#9a239b075a347b23dde30475c69ef915354178b3"
+  integrity sha512-rwTcaIOM5HWdLknQpm2iwutpUMbu22ts5NdcGW/Ey7ClaicPAdyithK0ZS/sxaj5FBNi+Vu2gGLq7sdutCokFw==
   dependencies:
-    "@automatons/parser" "^1.2.105"
+    "@automatons/parser" "^1.2.111"
     "@automatons/tools" "^2.2.67"
     prettier "^3.10.3"
-    ts-morph "^29.0.1"
+    ts-morph "^29.1.0"
 
 "@babel/code-frame@^7.0.0", "@babel/code-frame@^7.26.2", "@babel/code-frame@^7.29.7":
   version "7.29.7"
@@ -4947,7 +4947,7 @@ ts-interface-checker@^0.1.9:
   resolved "https://registry.yarnpkg.com/ts-interface-checker/-/ts-interface-checker-0.1.13.tgz#784fd3d679722bc103b1b4b8030bcddb5db2a699"
   integrity sha512-Y/arvbn+rrz3JCKl9C4kVNfTfSm2/mEp5FSz5EsZSANGPSlQrpRI5M4PKF+mJnE52jOO90PnPSc3Ur3bTQw0gA==
 
-ts-morph@^29.0.1, ts-morph@^29.1.1:
+ts-morph@^29.1.0, ts-morph@^29.1.1:
   version "29.1.1"
   resolved "https://registry.yarnpkg.com/ts-morph/-/ts-morph-29.1.1.tgz#379f560cd54bf5764aa72ecba558af36f4b60f5e"
   integrity sha512-kMrxKeOU/Uo4lqv6nieSW62h3QjYGT712tt9s/9ipszFbQeG5MFceFi6W1zK8+f3z/mXPmvDZlO/JIgbEYMZfg==
