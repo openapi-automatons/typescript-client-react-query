@@ -38,7 +38,7 @@
   "dependencies": {
     "@automatons/parser": "^1.2.100",
     "@automatons/tools": "^2.2.69",
-    "@automatons/typescript-client-fetch": "^1.2.75",
+    "@automatons/typescript-client-fetch": "^1.2.76",
     "prettier": "^3.10.3",
     "ts-morph": "^29.1.1"
   },

@@ -45,15 +45,15 @@
   dependencies:
     js-yaml "^5.6.1"
 
-"@automatons/typescript-client-fetch@^1.2.75":
-  version "1.2.75"
-  resolved "https://registry.yarnpkg.com/@automatons/typescript-client-fetch/-/typescript-client-fetch-1.2.75.tgz#9a239b075a347b23dde30475c69ef915354178b3"
-  integrity sha512-rwTcaIOM5HWdLknQpm2iwutpUMbu22ts5NdcGW/Ey7ClaicPAdyithK0ZS/sxaj5FBNi+Vu2gGLq7sdutCokFw==
+"@automatons/typescript-client-fetch@^1.2.76":
+  version "1.2.76"
+  resolved "https://registry.yarnpkg.com/@automatons/typescript-client-fetch/-/typescript-client-fetch-1.2.76.tgz#35249c7f4bb14fe41563d5f74f0d1fbc9155ebf8"
+  integrity sha512-DFUpgQ2p9UxlIc8V11UDPxgwk/RSSCquiI9fYmg+8XtQhjFk/l+cJVo9o2xwDb65Cc0SC/awTKQ8Q8jV5gWslw==
   dependencies:
     "@automatons/parser" "^1.2.111"
     "@automatons/tools" "^2.2.67"
     prettier "^3.10.3"
-    ts-morph "^29.1.0"
+    ts-morph "^29.1.1"
 
 "@babel/code-frame@^7.0.0", "@babel/code-frame@^7.26.2", "@babel/code-frame@^7.29.7":
   version "7.29.7"
@@ -4947,7 +4947,7 @@ ts-interface-checker@^0.1.9:
   resolved "https://registry.yarnpkg.com/ts-interface-checker/-/ts-interface-checker-0.1.13.tgz#784fd3d679722bc103b1b4b8030bcddb5db2a699"
   integrity sha512-Y/arvbn+rrz3JCKl9C4kVNfTfSm2/mEp5FSz5EsZSANGPSlQrpRI5M4PKF+mJnE52jOO90PnPSc3Ur3bTQw0gA==
 
-ts-morph@^29.1.0, ts-morph@^29.1.1:
+ts-morph@^29.1.1:
   version "29.1.1"
   resolved "https://registry.yarnpkg.com/ts-morph/-/ts-morph-29.1.1.tgz#379f560cd54bf5764aa72ecba558af36f4b60f5e"
   integrity sha512-kMrxKeOU/Uo4lqv6nieSW62h3QjYGT712tt9s/9ipszFbQeG5MFceFi6W1zK8+f3z/mXPmvDZlO/JIgbEYMZfg==
